@@ -21,6 +21,8 @@ Neural flood forecasters are often compared without separating what actually cha
 
 **[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** — a prototype built with a team during the ESIGELEC × Hutchinson hackathon: computer vision for part quality, workstation layout and protective equipment, with an MLOps layer for datasets, training and model tracking.
 
+**[Delivery consolidation](https://github.com/wissamsama/delivery-consolidation)** — a team project at ESIGELEC: planning supplier-to-plant deliveries so that loads fit into fewer trucks. I wrote the planning engine: an exact shortest path in a directed acyclic graph of departure days for each supplier–plant couple, then an integer linear programme that spreads deliveries over the week for each plant.
+
 ### Links
 
 [ORCID 0009-0004-5171-5708](https://orcid.org/0009-0004-5171-5708) · [LinkedIn](https://www.linkedin.com/in/wissam-abdelwahed/)
@@ -51,5 +53,7 @@ Les prévisionnistes neuronaux d'inondations sont souvent comparés sans disting
 ### Travaux appliqués
 
 **[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** : prototype réalisé en équipe lors du hackathon ESIGELEC × Hutchinson. Vision par ordinateur pour la qualité des pièces, l'organisation du poste et les équipements de protection, avec une couche MLOps pour les jeux de données, les entraînements et le suivi des modèles.
+
+**[Delivery consolidation](https://github.com/wissamsama/delivery-consolidation)** : projet d'équipe à l'ESIGELEC pour planifier les livraisons fournisseurs vers usines afin de remplir moins de camions. J'ai écrit le moteur de planification : un plus court chemin exact dans un graphe orienté acyclique des jours de départ, pour chaque couple fournisseur–usine, puis un programme linéaire en nombres entiers qui répartit les livraisons sur la semaine pour chaque usine.
 
 </details>

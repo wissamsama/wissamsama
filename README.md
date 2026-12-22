@@ -17,6 +17,11 @@ W. Abdelwahed, K. Khodjerane, K. Alsaih, J. Ah-Pine, M. H. F. Md Fauadi — subm
 
 Neural flood forecasters are often compared without separating what actually changes between them: the prediction target, the observations, the training objective or the inference procedure. This study tries to disentangle these factors. It compares a diffusion forecaster with a deterministic counterpart of the same architecture, uses the same sparse sensor masks for every model, and runs two pre-registered factorial experiments with dense and 95%-missing observations. The repository rebuilds every table and figure from versioned data, and 122 automated checks recompute each number reported in the paper.
 
+**[The abelian sandpile model](https://github.com/wissamsama/abelian-sandpile)**
+M1 research project (TER), Applied Mathematics and Modelling, Université de Rouen Normandie, 2024–2025, supervised by J.-B. Bardet.
+
+A study of the simplest model of self-organized criticality, following F. Redig's lecture notes: recurrent configurations and the burning algorithm, their bijection with spanning trees, the sandpile group and the stationary measure of the dynamics. The repository adds a small simulation that checks these results numerically, such as the number of recurrent configurations equal to det Δ, and draws the identity element of the sandpile group.
+
 ### Applied work
 
 **[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** — a prototype built with a team during the ESIGELEC × Hutchinson hackathon: computer vision for part quality, workstation layout and protective equipment, with an MLOps layer for datasets, training and model tracking.
@@ -53,6 +58,11 @@ Ce sont des directions sur lesquelles je souhaite travailler, pas des domaines q
 **[Reconstruction base and observation regime confound performance attribution in neural flood forecasting](https://github.com/wissamsama/floodcast-attribution)**, article soumis.
 
 Les prévisionnistes neuronaux d'inondations sont souvent comparés sans distinguer ce qui change réellement entre eux : la cible prédite, les observations, l'objectif d'entraînement ou la procédure d'inférence. Cette étude cherche à démêler ces facteurs. Elle compare un modèle de diffusion à un modèle déterministe de même architecture, utilise les mêmes masques de capteurs pour tous les modèles et repose sur deux expériences factorielles pré-enregistrées, avec des observations denses et 95 % manquantes. Le dépôt reconstruit chaque tableau et chaque figure à partir de données versionnées, et 122 vérifications automatiques recalculent chaque chiffre publié dans l'article.
+
+**[Le modèle du tas de sable abélien](https://github.com/wissamsama/abelian-sandpile)**
+Projet de recherche de M1 (TER), Mathématiques Appliquées et Modélisation, Université de Rouen Normandie, 2024-2025, encadré par J.-B. Bardet.
+
+Étude du modèle le plus simple de criticalité auto-organisée, en suivant les notes de cours de F. Redig : configurations récurrentes et algorithme de brûlage, bijection avec les arbres couvrants, groupe du tas de sable et mesure stationnaire de la dynamique. Le dépôt ajoute une petite simulation qui vérifie numériquement ces résultats, par exemple que le nombre de configurations récurrentes vaut det Δ, et trace l'élément neutre du groupe du tas de sable.
 
 ### Travaux appliqués
 

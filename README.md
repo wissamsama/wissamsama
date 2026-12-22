@@ -1,38 +1,54 @@
-### Hi, I'm Wissam Abdelwahed 👋
+## Wissam Abdelwahed
 
-AI engineering student in Rouen, France. I like going the whole way: **from the research question to the model running in production**.
+I am interested in the **mathematical foundations of machine learning**, and in how to build models that **understand, represent and predict complex systems** rather than only fit correlations in data. I am preparing to pursue a **PhD at the intersection of mathematics, physics and machine learning**, with a focus on models that use prior knowledge, quantify their uncertainty and help understand the systems they describe.
 
-#### Featured projects
+### Research interests
 
-**🌊 [FloodCast — performance attribution in neural flood forecasting](https://github.com/wissamsama/floodcast-attribution)**
-Research: what actually drives the performance differences between neural flood forecasters? The study separates the prediction target, the observations, the training objective and the inference procedure, by comparing a diffusion model with its deterministic twin under dense and 95%-missing sensor observation. Manuscript submitted; every number in the paper is recomputed automatically from versioned data.
-`PyTorch` · `diffusion models` · `reproducible research`
+- **World models and representation learning** — learning the state of a system and its dynamics, with models that truly predict how one state evolves into the next; scientific foundation models and multimodal learning.
+- **Scientific machine learning** — combining physical knowledge, differential equations and statistical learning: physics-informed neural networks, inverse problems, hybrid physics–data models.
+- **Probabilistic modelling and uncertainty** — Bayesian inference, Gaussian processes and deep GPs, and robustness to model misspecification.
+- **Causality and generalisation** — identifying the mechanisms behind observed phenomena, and models that stay reliable outside their training conditions.
+- **Theory of machine learning** — probability, statistics, optimisation and learning theory.
 
-**🏭 [ARGOS — industrial vision at the workstation](https://github.com/wissamsama/hackathon-hutchinson)**
-ESIGELEC × Hutchinson hackathon: a camera at the workstation detects non-conforming parts, 5S layout deviations and missing PPE, on site and without cloud. An MLOps workspace on Databricks handles the rest: versioned datasets, training, model registry, deployment and monitoring.
-`YOLO` · `MLflow` · `Databricks` · `FastAPI` · `React`
+### Current research
 
-#### Toolbox
+**[Reconstruction base and observation regime confound performance attribution in neural flood forecasting](https://github.com/wissamsama/floodcast-attribution)**
+W. Abdelwahed, K. Khodjerane, K. Alsaih, J. Ah-Pine, M. H. F. Md Fauadi — *submitted*.
 
-`Python` · `PyTorch` · `Ultralytics YOLO` · `scikit-learn` · `MLflow` · `Databricks` · `FastAPI` · `React / TypeScript` · `Docker` · `Git` · `LaTeX`
+Which change actually produces the performance gains reported between neural flood forecasters: the prediction target, the observations, the training objective or the inference procedure? The study isolates each factor: an architecture-matched deterministic twin of a diffusion forecaster, shared sparse-sensor masks, same-checkpoint sampling controls, and two **pre-registered factorial experiments** under dense and 95%-missing observation. Every number in the paper is recomputed from versioned data by **122 automated claim checks**.
 
-#### Contact
+### Applied work
 
-[LinkedIn](https://www.linkedin.com/in/wissam-abdelwahed/)
+**[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** — computer vision on the factory floor (part quality, workstation layout, protective equipment) with an MLOps workspace for datasets, training and model monitoring. ESIGELEC × Hutchinson hackathon.
+
+### Links
+
+[ORCID 0009-0004-5171-5708](https://orcid.org/0009-0004-5171-5708) · [LinkedIn](https://www.linkedin.com/in/wissam-abdelwahed/)
+
+<sub>Python · PyTorch · scikit-learn · LaTeX · Git · Docker · MLflow</sub>
 
 <details>
 <summary>🇫🇷 Version française</summary>
 
-### Bonjour, je suis Wissam Abdelwahed
+## Wissam Abdelwahed
 
-Élève ingénieur en intelligence artificielle à Rouen. J'aime faire le chemin complet : **de la question de recherche au modèle qui tourne en production**.
+Je m'intéresse aux **fondements mathématiques de l'apprentissage automatique**, et à la manière de construire des modèles capables de **comprendre, représenter et prédire des systèmes complexes** plutôt que d'apprendre seulement des corrélations dans les données. Je me prépare à une **thèse à l'intersection des mathématiques, de la physique et de l'apprentissage automatique**, avec un intérêt particulier pour les modèles qui intègrent des connaissances préalables, quantifient leur incertitude et aident à comprendre les systèmes étudiés.
 
-**🌊 [FloodCast — attribution des performances en prévision d'inondations](https://github.com/wissamsama/floodcast-attribution)**
-Recherche : qu'est-ce qui fait vraiment varier les performances des prévisionnistes neuronaux d'inondations ? On distingue la cible prédite, les observations, l'objectif d'entraînement et l'inférence. Pour cela, on compare un modèle de diffusion à son jumeau déterministe, en observation dense et avec 95 % de capteurs manquants. Article soumis ; chaque chiffre de l'article est recalculé automatiquement à partir des données versionnées.
+### Axes de recherche
 
-**🏭 [ARGOS — vision industrielle au poste de production](https://github.com/wissamsama/hackathon-hutchinson)**
-Hackathon ESIGELEC × Hutchinson : une caméra au poste détecte les pièces non conformes, les écarts de rangement 5S et les EPI manquants, sur site et sans cloud. Un espace MLOps sur Databricks gère le reste : jeux de données versionnés, entraînements, registre, déploiement et surveillance des modèles.
+- **World models et apprentissage de représentations** : apprendre l'état d'un système et sa dynamique, avec des modèles qui prédisent réellement l'évolution d'un état vers un autre ; modèles de fondation scientifiques et apprentissage multimodal.
+- **Scientific machine learning** : combiner connaissances physiques, équations différentielles et apprentissage statistique ; PINNs, problèmes inverses, approches hybrides physique–données.
+- **Modélisation probabiliste et incertitude** : inférence bayésienne, processus gaussiens et deep GP, robustesse à une mauvaise spécification des modèles.
+- **Causalité et généralisation** : identifier les mécanismes derrière les phénomènes observés ; des modèles fiables hors des conditions d'entraînement.
+- **Théorie de l'apprentissage** : probabilités, statistiques, optimisation et théorie de l'apprentissage.
 
-Contact : [LinkedIn](https://www.linkedin.com/in/wissam-abdelwahed/)
+### Recherche en cours
+
+**[Reconstruction base and observation regime confound performance attribution in neural flood forecasting](https://github.com/wissamsama/floodcast-attribution)**, article soumis.
+Quel changement produit vraiment les écarts de performance entre prévisionnistes neuronaux d'inondations ? L'étude isole chaque facteur : jumeau déterministe à architecture égale d'un modèle de diffusion, masques de capteurs partagés, contrôles d'échantillonnage et deux **expériences factorielles pré-enregistrées**. Chaque chiffre de l'article est recalculé par **122 vérifications automatiques**.
+
+### Travaux appliqués
+
+**[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** : vision par ordinateur en usine et MLOps (hackathon ESIGELEC × Hutchinson).
 
 </details>

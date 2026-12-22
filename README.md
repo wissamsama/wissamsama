@@ -25,6 +25,8 @@ Neural flood forecasters are often compared without separating what actually cha
 
 **[Mur'AI](https://github.com/wissamsama/murai-ai-governance)** — a team project: a registry of the AI applications used in a company, with a rule engine that builds a compliance assessment (responsible AI, GDPR) from each application's context, and monthly cost tracking. I worked in particular on the FinOps report and its carbon-footprint estimate.
 
+**[TravelAgent.ai](https://github.com/wissamsama/travelagent-multi-agent)** — a team project: a multi-agent travel planner built with Google ADK and Gemini, where a supervisor agent routes each request to flight, hotel and activity agents grounded in their databases. I built the supervisor and its integration of the specialist agents, a ReAct variant, the user-preference handling and the interface.
+
 ### Links
 
 [ORCID 0009-0004-5171-5708](https://orcid.org/0009-0004-5171-5708) · [LinkedIn](https://www.linkedin.com/in/wissam-abdelwahed/)
@@ -59,5 +61,7 @@ Les prévisionnistes neuronaux d'inondations sont souvent comparés sans disting
 **[Delivery consolidation](https://github.com/wissamsama/delivery-consolidation)** : projet d'équipe à l'ESIGELEC pour planifier les livraisons fournisseurs vers usines afin de remplir moins de camions. J'ai écrit le moteur de planification : un plus court chemin exact dans un graphe orienté acyclique des jours de départ, pour chaque couple fournisseur–usine, puis un programme linéaire en nombres entiers qui répartit les livraisons sur la semaine pour chaque usine.
 
 **[Mur'AI](https://github.com/wissamsama/murai-ai-governance)** : projet d'équipe. Un registre des applications d'IA d'une entreprise, avec un moteur de règles qui construit l'évaluation de conformité (IA responsable, RGPD) à partir du contexte de chaque application, et un suivi mensuel des coûts. J'ai notamment travaillé sur le rapport FinOps et son estimation de l'empreinte carbone.
+
+**[TravelAgent.ai](https://github.com/wissamsama/travelagent-multi-agent)** : projet d'équipe. Un planificateur de voyages multi-agents (Google ADK, Gemini) : un agent superviseur confie chaque demande à des agents vols, hôtels et activités qui s'appuient sur leurs bases de données. J'ai réalisé le superviseur et l'intégration des agents spécialisés, une variante ReAct, la gestion des préférences utilisateur et l'interface.
 
 </details>

@@ -1,54 +1,55 @@
 ## Wissam Abdelwahed
 
-I am interested in the **mathematical foundations of machine learning**, and in how to build models that **understand, represent and predict complex systems** rather than only fit correlations in data. I am preparing to pursue a **PhD at the intersection of mathematics, physics and machine learning**, with a focus on models that use prior knowledge, quantify their uncertainty and help understand the systems they describe.
+I am a final-year engineering student at ESIGELEC, specialising in artificial intelligence, and I would like to continue with a PhD. What draws me to research is the mathematics behind learning methods, and the question of how models can make use of what we already know about a system — its physics, its structure, the uncertainty in our observations — rather than relying on data alone.
 
 ### Research interests
 
-- **World models and representation learning** — learning the state of a system and its dynamics, with models that truly predict how one state evolves into the next; scientific foundation models and multimodal learning.
-- **Scientific machine learning** — combining physical knowledge, differential equations and statistical learning: physics-informed neural networks, inverse problems, hybrid physics–data models.
-- **Probabilistic modelling and uncertainty** — Bayesian inference, Gaussian processes and deep GPs, and robustness to model misspecification.
-- **Causality and generalisation** — identifying the mechanisms behind observed phenomena, and models that stay reliable outside their training conditions.
-- **Theory of machine learning** — probability, statistics, optimisation and learning theory.
+- **World models and representation learning** — learning representations of a system's state and of how it evolves, and what it would take for such models to generalise beyond the conditions they were trained on.
+- **Scientific and physics-informed machine learning** — combining differential equations and physical knowledge with learning from data: physics-informed networks, inverse problems, hybrid models.
+- **Probabilistic and Bayesian machine learning** — representing and quantifying predictive uncertainty: Bayesian inference, Gaussian processes and deep GPs, and how these methods behave when the model is misspecified.
 
-### Current research
+These are directions I want to work on, rather than areas I claim to master. Underlying all three is an interest in the theory of learning — probability, statistics and optimisation — and in causal questions: understanding why a model works, not only how well.
+
+### Research
 
 **[Reconstruction base and observation regime confound performance attribution in neural flood forecasting](https://github.com/wissamsama/floodcast-attribution)**
-W. Abdelwahed, K. Khodjerane, K. Alsaih, J. Ah-Pine, M. H. F. Md Fauadi — *submitted*.
+W. Abdelwahed, K. Khodjerane, K. Alsaih, J. Ah-Pine, M. H. F. Md Fauadi — submitted.
 
-Which change actually produces the performance gains reported between neural flood forecasters: the prediction target, the observations, the training objective or the inference procedure? The study isolates each factor: an architecture-matched deterministic twin of a diffusion forecaster, shared sparse-sensor masks, same-checkpoint sampling controls, and two **pre-registered factorial experiments** under dense and 95%-missing observation. Every number in the paper is recomputed from versioned data by **122 automated claim checks**.
+Neural flood forecasters are often compared without separating what actually changes between them: the prediction target, the observations, the training objective or the inference procedure. This study tries to disentangle these factors. It compares a diffusion forecaster with a deterministic counterpart of the same architecture, uses the same sparse sensor masks for every model, and runs two pre-registered factorial experiments with dense and 95%-missing observations. The repository rebuilds every table and figure from versioned data, and 122 automated checks recompute each number reported in the paper.
 
 ### Applied work
 
-**[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** — computer vision on the factory floor (part quality, workstation layout, protective equipment) with an MLOps workspace for datasets, training and model monitoring. ESIGELEC × Hutchinson hackathon.
+**[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** — a prototype built with a team during the ESIGELEC × Hutchinson hackathon: computer vision for part quality, workstation layout and protective equipment, with an MLOps layer for datasets, training and model tracking.
 
 ### Links
 
 [ORCID 0009-0004-5171-5708](https://orcid.org/0009-0004-5171-5708) · [LinkedIn](https://www.linkedin.com/in/wissam-abdelwahed/)
 
-<sub>Python · PyTorch · scikit-learn · LaTeX · Git · Docker · MLflow</sub>
+<sub>Python · PyTorch · scikit-learn · MLflow · Git · Docker · LaTeX</sub>
 
 <details>
 <summary>🇫🇷 Version française</summary>
 
 ## Wissam Abdelwahed
 
-Je m'intéresse aux **fondements mathématiques de l'apprentissage automatique**, et à la manière de construire des modèles capables de **comprendre, représenter et prédire des systèmes complexes** plutôt que d'apprendre seulement des corrélations dans les données. Je me prépare à une **thèse à l'intersection des mathématiques, de la physique et de l'apprentissage automatique**, avec un intérêt particulier pour les modèles qui intègrent des connaissances préalables, quantifient leur incertitude et aident à comprendre les systèmes étudiés.
+Je suis en dernière année d'école d'ingénieur à l'ESIGELEC, spécialisé en intelligence artificielle, et je souhaite poursuivre en doctorat. Ce qui m'attire dans la recherche, ce sont les mathématiques derrière les méthodes d'apprentissage, et la question de savoir comment un modèle peut tirer parti de ce que l'on sait déjà d'un système (sa physique, sa structure, l'incertitude de nos observations) plutôt que de s'appuyer uniquement sur les données.
 
-### Axes de recherche
+### Centres d'intérêt scientifiques
 
-- **World models et apprentissage de représentations** : apprendre l'état d'un système et sa dynamique, avec des modèles qui prédisent réellement l'évolution d'un état vers un autre ; modèles de fondation scientifiques et apprentissage multimodal.
-- **Scientific machine learning** : combiner connaissances physiques, équations différentielles et apprentissage statistique ; PINNs, problèmes inverses, approches hybrides physique–données.
-- **Modélisation probabiliste et incertitude** : inférence bayésienne, processus gaussiens et deep GP, robustesse à une mauvaise spécification des modèles.
-- **Causalité et généralisation** : identifier les mécanismes derrière les phénomènes observés ; des modèles fiables hors des conditions d'entraînement.
-- **Théorie de l'apprentissage** : probabilités, statistiques, optimisation et théorie de l'apprentissage.
+- **World models et apprentissage de représentations** : apprendre des représentations de l'état d'un système et de son évolution, et comprendre ce qu'il faudrait à ces modèles pour généraliser au-delà des conditions d'entraînement.
+- **Machine learning scientifique et guidé par la physique** : associer équations différentielles et connaissances physiques à l'apprentissage à partir des données : réseaux informés par la physique, problèmes inverses, modèles hybrides.
+- **Machine learning probabiliste et bayésien** : représenter et quantifier l'incertitude des prédictions : inférence bayésienne, processus gaussiens et deep GP, et comportement de ces méthodes lorsque le modèle est mal spécifié.
 
-### Recherche en cours
+Ce sont des directions sur lesquelles je souhaite travailler, pas des domaines que je prétends maîtriser. Elles ont en commun un intérêt pour la théorie de l'apprentissage (probabilités, statistiques, optimisation) et pour les questions causales : comprendre pourquoi un modèle fonctionne, pas seulement à quel point.
+
+### Recherche
 
 **[Reconstruction base and observation regime confound performance attribution in neural flood forecasting](https://github.com/wissamsama/floodcast-attribution)**, article soumis.
-Quel changement produit vraiment les écarts de performance entre prévisionnistes neuronaux d'inondations ? L'étude isole chaque facteur : jumeau déterministe à architecture égale d'un modèle de diffusion, masques de capteurs partagés, contrôles d'échantillonnage et deux **expériences factorielles pré-enregistrées**. Chaque chiffre de l'article est recalculé par **122 vérifications automatiques**.
+
+Les prévisionnistes neuronaux d'inondations sont souvent comparés sans distinguer ce qui change réellement entre eux : la cible prédite, les observations, l'objectif d'entraînement ou la procédure d'inférence. Cette étude cherche à démêler ces facteurs. Elle compare un modèle de diffusion à un modèle déterministe de même architecture, utilise les mêmes masques de capteurs pour tous les modèles et repose sur deux expériences factorielles pré-enregistrées, avec des observations denses et 95 % manquantes. Le dépôt reconstruit chaque tableau et chaque figure à partir de données versionnées, et 122 vérifications automatiques recalculent chaque chiffre publié dans l'article.
 
 ### Travaux appliqués
 
-**[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** : vision par ordinateur en usine et MLOps (hackathon ESIGELEC × Hutchinson).
+**[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** : prototype réalisé en équipe lors du hackathon ESIGELEC × Hutchinson. Vision par ordinateur pour la qualité des pièces, l'organisation du poste et les équipements de protection, avec une couche MLOps pour les jeux de données, les entraînements et le suivi des modèles.
 
 </details>

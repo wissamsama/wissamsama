@@ -23,6 +23,8 @@ Neural flood forecasters are often compared without separating what actually cha
 
 **[Delivery consolidation](https://github.com/wissamsama/delivery-consolidation)** — a team project at ESIGELEC: planning supplier-to-plant deliveries so that loads fit into fewer trucks. I wrote the planning engine: an exact shortest path in a directed acyclic graph of departure days for each supplier–plant couple, then an integer linear programme that spreads deliveries over the week for each plant.
 
+**[Mur'AI](https://github.com/wissamsama/murai-ai-governance)** — a team project: a registry of the AI applications used in a company, with a rule engine that builds a compliance assessment (responsible AI, GDPR) from each application's context, and monthly cost tracking. I worked in particular on the FinOps report and its carbon-footprint estimate.
+
 ### Links
 
 [ORCID 0009-0004-5171-5708](https://orcid.org/0009-0004-5171-5708) · [LinkedIn](https://www.linkedin.com/in/wissam-abdelwahed/)
@@ -55,5 +57,7 @@ Les prévisionnistes neuronaux d'inondations sont souvent comparés sans disting
 **[ARGOS](https://github.com/wissamsama/hackathon-hutchinson)** : prototype réalisé en équipe lors du hackathon ESIGELEC × Hutchinson. Vision par ordinateur pour la qualité des pièces, l'organisation du poste et les équipements de protection, avec une couche MLOps pour les jeux de données, les entraînements et le suivi des modèles.
 
 **[Delivery consolidation](https://github.com/wissamsama/delivery-consolidation)** : projet d'équipe à l'ESIGELEC pour planifier les livraisons fournisseurs vers usines afin de remplir moins de camions. J'ai écrit le moteur de planification : un plus court chemin exact dans un graphe orienté acyclique des jours de départ, pour chaque couple fournisseur–usine, puis un programme linéaire en nombres entiers qui répartit les livraisons sur la semaine pour chaque usine.
+
+**[Mur'AI](https://github.com/wissamsama/murai-ai-governance)** : projet d'équipe. Un registre des applications d'IA d'une entreprise, avec un moteur de règles qui construit l'évaluation de conformité (IA responsable, RGPD) à partir du contexte de chaque application, et un suivi mensuel des coûts. J'ai notamment travaillé sur le rapport FinOps et son estimation de l'empreinte carbone.
 
 </details>
